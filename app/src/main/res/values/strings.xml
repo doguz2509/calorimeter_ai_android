@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Calorimeter AI</string>
+    
+    <!-- Navigation -->
+    <string name="nav_meal_input">Add Meal</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_history">History</string>
+    <string name="nav_profile">Profile</string>
+    
+    <!-- Onboarding -->
+    <string name="welcome_title">Welcome to Calorimeter AI</string>
+    <string name="welcome_subtitle">Track your meals with AI-powered nutrition analysis</string>
+    <string name="get_started">Get Started</string>
+    
+    <!-- Meal Input -->
+    <string name="meal_input_title">Add Meal</string>
+    <string name="meal_input_text">Type what you ate</string>
+    <string name="meal_input_voice">Record your meal</string>
+    <string name="meal_input_photo">Scan receipt or photo</string>
+    <string name="parse_meal">Parse Meal</string>
+    <string name="parsing">Parsing...</string>
+    
+    <!-- Meal Confirmation -->
+    <string name="confirm_meal">Confirm Meal</string>
+    <string name="save_meal">Save Meal</string>
+    <string name="cancel">Cancel</string>
+    <string name="saving">Saving...</string>
+    
+    <!-- Macros -->
+    <string name="calories">Calories</string>
+    <string name="protein">Protein</string>
+    <string name="fat">Fat</string>
+    <string name="carbs">Carbs</string>
+    
+    <!-- Profile -->
+    <string name="profile_title">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="calorie_calculator">Calorie Calculator</string>
+    <string name="settings">Settings</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Common -->
+    <string name="error">Error</string>
+    <string name="ok">OK</string>
+    <string name="loading">Loading...</string>
+</resources>
